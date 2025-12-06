@@ -7,6 +7,7 @@ export default defineConfig({
     tailwindcss(),
 
   ],
+  base: '/Joblisting-with-react/',
   server: {
     proxy: {
       '/api': {
